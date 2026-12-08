@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 240 240">
+  <!-- Shelfkeep "Parcel" mark (option D2 from docs/brand/logo-cube-refined.html). Tile is cropped edge to edge. -->
+  <defs>
+    <linearGradient id="sk-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4CC7FA"/><stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="sk-gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="sk-tape" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+      <rect width="256" height="256" fill="#fff"/>
+      <path d="M156.1 67.6 L171.9 76.4 L99.9 116.4 L84.1 107.6 Z" fill="#000"/>
+      <path d="M84.1 119.6 L99.9 128.4 L99.9 150.4 L84.1 141.6 Z" fill="#000"/>
+    </mask>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#sk-sky)"/>
+  <rect x="8" y="8" width="240" height="240" rx="58" fill="url(#sk-gloss)"/>
+  <g transform="translate(0,-5)" fill="#fff" stroke="#fff" stroke-width="7" stroke-linejoin="round" mask="url(#sk-tape)">
+    <path d="M128 52 L200 92 L128 132 L56 92 Z"/>
+    <path d="M56 104 L122 140.7 L122 214.7 L56 178 Z" opacity=".8"/>
+    <path d="M200 104 L134 140.7 L134 214.7 L200 178 Z" opacity=".56"/>
+  </g>
+</svg>
